@@ -1,0 +1,10 @@
+# Do not commit exam datasets unless explicitly allowed
+data/*.csv
+data/*.tsv
+data/*.xlsx
+data/*.parquet
+
+# Generated artifacts
+outputs/
+figures/
+
