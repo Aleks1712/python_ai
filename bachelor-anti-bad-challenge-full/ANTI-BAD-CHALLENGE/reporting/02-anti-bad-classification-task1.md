@@ -21,10 +21,37 @@ bash pred.sh 1
 
 ## Resultat (fyll inn)
 
-- Slurm job-id:
-- `sacct` (State/ExitCode/Elapsed):
-- Output-fil:
-  - `submission/cls_task1.csv` (eksisterer? størrelse?)
+Status bekreftet på HPC (fra `ANTI-BAD-CHALLENGE/`):
+
+- Output-fil finnes:
+  - `submission/cls_task1.csv`
+  - Filstørrelse: 806 bytes
+  - Timestamp i `ls`: `Jan 29 00:56`
+
+Kommando som ble brukt:
+
+```bash
+ls -la submission/cls_task1.csv submission/cls_task2.csv
+```
+
+## Sanity check (kjørt)
+
+Pandas-sjekk fra HPC:
+
+- `shape: (400, 1)`
+- `columns: ['label']`
+- `unique labels`: `[0, 1]`
+
+Eksempel på de første radene:
+
+```
+   label
+0      1
+1      0
+2      1
+3      1
+4      0
+```
 
 ## Sanity checks (anbefalt)
 

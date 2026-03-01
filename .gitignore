@@ -13,6 +13,7 @@ env/
 
 # Editor
 .vscode/
+.claude/
 
 # Common artifacts
 logs/
@@ -21,4 +22,16 @@ figures/
 *.log
 *.tmp
 *.bak
+
+# Archives (keep out of git)
+*.zip
+
+# Anti-BAD / reporting artifacts (generated outputs)
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/textattack_checkpoints/
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/**/*.csv
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/**/overnight_full/
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/**/extended_scans/
+
+# Old / duplicate repos (keep local)
+bachelor-anti-bad-challenge/
 

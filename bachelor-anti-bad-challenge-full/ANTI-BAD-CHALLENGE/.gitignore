@@ -11,9 +11,11 @@ __pycache__/
 # *.log
 *.out
 *.err
+logs/
 
 # IDE
 .vscode/
+.claude/
 
 # Checkpoints and model weights
 ckpts/
@@ -21,6 +23,19 @@ ckpts/
 *.safetensors
 *.pth
 *.pt
+*.zip
 
 # LLM API keys and environment variables
 .env
+
+# Local datasets (avoid committing large data)
+external_datasets/
+
+# Hugging Face cache (keep local)
+.hf_cache/
+
+# Reporting artifacts (generated outputs)
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/textattack_checkpoints/
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/**/overnight_full/
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/**/extended_scans/
+bachelor-anti-bad-challenge-full/ANTI-BAD-CHALLENGE/reporting/**/*.csv
